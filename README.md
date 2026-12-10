@@ -56,7 +56,7 @@ Hi, I’m **Shanmukha Penta**, a passionate **Full Stack Developer** focused on 
 
 ## 🌐 Portfolio  
 
-🔗 https://shanmukha-portfolio-three.vercel.app  
+🔗 https://shanmukhapenta.vercel.app/ 
 🔗 https://github.com/shannu1653  
 
 <p align="center">
